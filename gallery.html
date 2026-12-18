@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Photographs gallery capturing key moments, places, and people from the Liberation War.">
+    <title>Gallery | Liberation War Archive</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-archive-green sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Liberation War Archive</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="documents.html">Documents</a></li>
+                    <li class="nav-item"><a class="nav-link" href="interviews.html">Interviews</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container my-5">
+        <h2 class="text-archive-green fw-bold mb-4 text-center">Photographs Gallery</h2>
+
+        <div class="text-center mb-4">
+            <span class="badge bg-success p-2 me-1">Events</span>
+            <span class="badge bg-primary p-2 me-1">Locations</span>
+            <span class="badge bg-dark p-2">Themes</span>
+        </div>
+
+        <div class="row g-4">
+            <!-- Photo 1 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <img src="./img/fredom fighter marching.png" class="card-img-top" alt="Freedom Fighters">
+                    <div class="card-body">
+                        <h6 class="card-title">Freedom Fighters Marching</h6>
+                        <p class="small text-muted">Category: Events | Location: Jessore</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#imgModal1">Zoom</button>
+                        <a href="./img/fredom fighter marching.png" download="freedom-fighters.jpg" class="btn btn-archive btn-sm">Download</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 2 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <img src="./img/mujibnagar.png" class="card-img-top" alt="Mujibnagar Memorial">
+                    <div class="card-body">
+                        <h6 class="card-title">Historic Mujibnagar</h6>
+                        <p class="small text-muted">Category: Locations | Location: Meherpur</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#imgModal2">Zoom</button>
+                        <a href="./img/mujibnagar.png" download="mujibnagar.jpg" class="btn btn-archive btn-sm">Download</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo 3 -->
+            <div class="col-md-4">
+                <div class="card shadow-sm h-100">
+                    <img src="./img/victory day.png" class="card-img-top" alt="Victory Day 1971">
+                    <div class="card-body">
+                        <h6 class="card-title">Victory Celebration</h6>
+                        <p class="small text-muted">Category: Themes | Location: Dhaka</p>
+                        <button class="btn btn-outline-success btn-sm" data-bs-toggle="modal" data-bs-target="#imgModal3">Zoom</button>
+                        <a href="./img/victory day.png" download="victory-1971.jpg" class="btn btn-archive btn-sm">Download</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Zoom Modals -->
+    <div class="modal fade" id="imgModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body p-0">
+                    <img src="./img/fredom fighter marching.png" class="img-fluid w-100" alt="Freedom Fighters Zoom">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="imgModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body p-0">
+                    <img src="./img/mujibnagar.png" class="img-fluid w-100" alt="Mujibnagar Zoom">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="imgModal3" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body p-0">
+                    <img src="./img/victory day.png" class="img-fluid w-100" alt="Victory Day Zoom">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">&copy; 2026 Liberation War Archive. All Rights Reserved.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
